@@ -15,3 +15,6 @@ TEXTO
 
 |O problema Seria| PROBLEMA|
 |----------------|---------|
+|***que afeta***| AFETA...| 
+|***cujo impacto é***|IMPACTO...|
+|***e uma boa solução seria***| SOLUÇÃO...|
