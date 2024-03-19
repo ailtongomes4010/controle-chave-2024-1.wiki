@@ -13,7 +13,7 @@ TEXTO
 
 ## 2.2 Instrução do Problema
 
-|O problema Seria| PROBLEMA|
+|***O problema Seria***| PROBLEMA|
 |----------------|---------|
 |***que afeta***| AFETA...| 
 |***cujo impacto é***|IMPACTO...|
