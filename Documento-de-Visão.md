@@ -13,8 +13,8 @@ TEXTO
 
 ## 2.2 Instrução do Problema
 
-|***O problema Seria***| PROBLEMA|
+|***O problema Seria***| Dificuldade de controlar entrega/posse das chaves|
 |----------------|---------|
-|***que afeta***| AFETA...| 
-|***cujo impacto é***|IMPACTO...|
-|***e uma boa solução seria***| SOLUÇÃO...|
+|***que afeta***|servidores e alunos | 
+|***cujo impacto é***| a limpeza dos laboratórios, aulas|
+|***e uma boa solução seria***| uma aplicação web para o cadastro das entregas e posse das chaves|
