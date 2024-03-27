@@ -35,16 +35,16 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 
 |Nome|Descrição|Responsabilidade|
 |----|---------|---------------|
-|Equipe de desenvolvimento|Estudantes da Universidade de Brasília da disciplina de MDS.| Desenvolver e Implementar o software.|
-|Equipe de Gestão de Projeto|Estudantes da Universidade de Brasília da disciplina de GPP.|	Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
-|Clientes|Centro de Ensino Médio 01 do Gama.|	Disponibilizar informações sobre os alunos .|
+|Equipe de desenvolvimento|Estudantes do Instituto Federal do Piauí Campus Angical| Desenvolver e Implementar o software.|
+|Equipe de Gestão de Projeto|Estudantes do Instituto Federal do Piauí Campus Angical|	Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+|Servidores/Alunos|Estudantes do Tec/Informatica Subsequente MODIII.|Disponibilizar informações sobre poses das chaves.|
 
 ## 3.2 Principais necessidades da parte interessada
 
 |Necessidade| Prioridade| Interesses| Solução atual| Solução proposta|
 |-----------|-------------|---------------|------------------|------------------|
-|Gerir a vida acadêmica dos alunos.| Alta| Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas.| Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.| Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.| 
-Notificar os responsáveis.| Alta| Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos| Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos.| Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.|
+|Gerir o controle das chaves.| Alta | Manter o controle diário de retirada e entrega das chaves para os servidores e aluno.| Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.| Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.| 
+Notificar os responsáveis.| Alta | Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos| Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos.| Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.|
 
 # 4 Visão geral do produto
 
