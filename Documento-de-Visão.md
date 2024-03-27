@@ -37,17 +37,17 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |----|---------|---------------|
 |Equipe de desenvolvimento|Estudantes do Instituto Federal do Piauí Campus Angical| Desenvolver e Implementar o software.|
 |Equipe de Gestão de Projeto|Estudantes do Instituto Federal do Piauí Campus Angical|	Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
-|Servidores/Alunos|Estudantes do Tec/Informatica Subsequente MODIII.|Disponibilizar informações sobre poses das chaves.|
+|Servidores/Alunos|Estudantes do Tec/Informatica Subsequente MODIII.|Disponibilizar informações sobre posse das chaves.|
 
 ## 3.2 Principais necessidades da parte interessada
 
 |Necessidade| Prioridade| Interesses| Solução atual| Solução proposta|
 |-----------|-------------|---------------|------------------|------------------|
-|Gerir o controle das chaves.| Alta | Manter o controle diário de retirada e entrega das chaves para os servidores e aluno.| Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.| Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.| 
-Notificar os responsáveis.| Alta | Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos| Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos.| Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.|
+|Gerir o controle das chaves.| Alta | Manter o controle diário de retirada e entrega das chaves para os servidores e aluno.| Método manual e ineficiente, utilizando somente o nome e identidade. | Exercer uma gerência mais eficiente da retirada das chaves com um auxílio de um software com maior confiabilidade que o sistema anterior .| 
+Notificar os responsáveis.| Alta |texto2| texto3| texto4|
 
 # 4 Visão geral do produto
 
 ## 4.1 Perspectiva do Produto
 
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
+O Sistema de Controle de Chaves para Instituições é uma solução tecnológica inovadora projetada para oferecer segurança, eficiência e praticidade na gestão de acesso as chaves. Desenvolvido com foco nas necessidades específicas das instituições, o produto apresenta uma série de recursos avançados que o tornam uma escolha ideal para garantir o controle adequado sobre o uso das chaves.
