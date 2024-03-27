@@ -3,7 +3,7 @@
 ## 1.1 Propósito 
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Projeto Keys.
 
-## 1.2 Escopo
+## 1.2 Escopo do Projeto
 TEXTO 
 ## 1.3 Visão Geral
 
