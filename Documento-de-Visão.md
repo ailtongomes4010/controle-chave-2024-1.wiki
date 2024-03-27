@@ -4,7 +4,7 @@
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Projeto Keys.
 
 ## 1.2 Escopo do Projeto
-O sistema de controle de chaves para instituição visa otimizar e organizar o processo de gerenciamento de chaves, proporcionando uma solução eficiente para garantir a segurança e a facilidade de acesso aos espaços internos. Este projeto busca implementar uma plataforma tecnológica que simplifique a gestão das chaves, reduzindo o tempo gasto em tarefas manuais e minimizando o risco de perda ou extravio.
+O sistema de controle de chaves para instituição visa otimizar e organizar o processo de gerenciamento de chaves, proporcionando uma solução eficiente para garantir a segurança das chaves. Este projeto busca implementar uma plataforma tecnológica que simplifique a gestão das chaves, minimizando o risco de perda das chaves.
 
 # 2. Posição
 
@@ -17,3 +17,8 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |***que afeta***|servidores e alunos | 
 |***cujo impacto é***| a limpeza dos laboratórios, aulas|
 |***e uma boa solução seria***| uma aplicação web para o cadastro das entregas e posse das chaves|
+## 2.3 Instrução de posição do produto
+
+|Para | os servidores|
+|-----|-------------|
+|o
