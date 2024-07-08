@@ -18,10 +18,10 @@ Caso de Uso | Descrição
 -- | --
 Solicitar autorização | Solicitar autorização ao responsável da chave.
 Consultar posse da chave | O usuário pode visualizar o histórico de uso das chaves. 
-Cadastrar posse da chave | cadastrar quem pegou a chave.
+Cadastrar posse da chave | Cadastrar quem pegou a chave.
 Transferir posse da chave | Transferia a posse da chave para outro usuário.
 Autorizar posse da chave | Autorizar uma solicitação de pose de chave. 
-Retirar posse da chave | cadastrar a devolução da chave.
+Retirar posse da chave | Cadastrar a devolução da chave.
 Manter chave | Criar, alterar ou deletar chaves.
 
 
