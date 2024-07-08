@@ -16,20 +16,13 @@ Vigilante | Perfil responsável por gerenciar posse das chaves.
 
 Caso de Uso | Descrição
 -- | --
-Texto1 | Criar, alterar ou deletar chaves.
-Texto1 | Texto1.
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
-Texto1 | Texto1
+Solicitar autorização | Solicitar autorização ao responsável da chave.
+Consultar posse da chave | O usuário pode visualizar o histórico de uso das chaves. 
+Cadastrar posse da chave | cadastrar quem pegou a chave.
+Transferir posse da chave | Transferia a posse da chave para outro usuário.
+Autorizar posse da chave | Autorizar uma solicitação de pose de chave. 
+Retirar posse da chave | cadastrar a devolução da chave.
+Manter chave | Criar, alterar ou deletar chaves.
 
 
 
