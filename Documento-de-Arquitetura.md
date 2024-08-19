@@ -24,5 +24,9 @@ Autorizar posse da chave | Autorizar uma solicitação de pose de chave.
 Retirar posse da chave | Cadastrar a devolução da chave.
 Manter chave | Criar, alterar ou deletar chaves.
 
+# 3. Visão Lógica
+## 3.1 Classes 
+![Diagrama de Classe - versao2 drawio]
+![chave drawio](https://github.com/user-attachments/assets/cdcbbba6-3a42-47a2-b46b-4c59bb1be8c5)
 
 
