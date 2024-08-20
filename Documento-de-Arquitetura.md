@@ -24,9 +24,16 @@ Autorizar posse da chave | Autorizar uma solicitação de pose de chave.
 Retirar posse da chave | Cadastrar a devolução da chave.
 Manter chave | Criar, alterar ou deletar chaves.
 
-# 3. Visão Lógica
+# 3 Visão Lógica
 ## 3.1 Classes 
-![Diagrama de Classe - versao2 drawio]
-![chave drawio](https://github.com/user-attachments/assets/cdcbbba6-3a42-47a2-b46b-4c59bb1be8c5)
+![Diagrama de Classe - versao2 drawio](https://github.com/user-attachments/assets/cdcbbba6-3a42-47a2-b46b-4c59bb1be8c5)
 
+### 3.2 Colaboração entre Classes
+* O objetivo deste tópico é apresentar as principais colaborações entre as classes para  executar suas funções dentro do sistema.
 
+### 3.2.1 Cartão CRC
+![Captura de tela de 2024-08-20 16-08-19](https://github.com/user-attachments/assets/35b0d55a-a8e2-4031-a710-e9c39fbb8936)
+
+### 3.2.2 Lógica das Responsabilidades
+**Classe**: Posse
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário
