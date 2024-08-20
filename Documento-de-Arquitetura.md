@@ -32,7 +32,7 @@ Manter chave | Criar, alterar ou deletar chaves.
 * O objetivo deste tópico é apresentar as principais colaborações entre as classes para  executar suas funções dentro do sistema.
 
 ### 3.2.1 Cartão CRC
-![Captura de tela de 2024-08-20 16-08-19](https://github.com/user-attachments/assets/35b0d55a-a8e2-4031-a710-e9c39fbb8936)
+![CRC posse](https://github.com/user-attachments/assets/a6e2a231-719a-4567-af09-c3e3443e41af)
 
 ### 3.2.2 Lógica das Responsabilidades
 **Classe**: Posse
