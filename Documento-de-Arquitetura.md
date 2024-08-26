@@ -46,3 +46,9 @@ Manter chave | Criar, alterar ou deletar chaves.
 - Verificar se o usuário tem autorização.
 - Add data de entrega da chave.
 - Mudar a chave para indisponível. 
+
+**Responsabilidade**: devolver() - Retirar a posse da chave de um usuário.
+- Pesquisar chave informada.
+- Cadastrar a data de devolução da chave.
+- Mudar chave para disponível.
+
